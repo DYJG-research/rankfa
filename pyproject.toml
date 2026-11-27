@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rankfa-aggregation"
+version = "1.0.0"
+description = "RankFA: modeling cross-judge dependence for LLM evaluation without ground-truth supervision"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+authors = [
+  {name = "Zhaoyang Shang"},
+  {name = "Boci Yang"},
+  {name = "Jianbin Guo"},
+  {name = "Sen Wang"},
+  {name = "Zhengjie Yu"},
+  {name = "Heng Zhao"},
+  {name = "Xiaobao Wang"},
+  {name = "Yin Luo"},
+  {name = "Lifeng Dong"},
+  {name = "Peng Zhang"}
+]
+dependencies = [
+  "numpy==1.26.4",
+  "pandas==2.2.3",
+  "scipy==1.12.0",
+  "scikit-learn==1.4.2"
+]
+
+[project.urls]
+Repository = "https://github.com/DYJG-research/rankfa"
+
+[tool.setuptools.packages.find]
+where = ["src"]
